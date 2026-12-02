@@ -1,0 +1,7 @@
+URL: https://www.laborum.cl/empleos/analista-de-estadisticas-1118091720.html
+EMPRESA: RANDSTAD SERVICIOS LTDA
+UBICACION: Las Condes, Región Metropolitana
+TIPO: Full-time - Híbrido
+
+DESCRIPCIÓN:
+Analista de estadísticasRandstad, consultora multinacional líder en soluciones de Recursos Humanos, presente en 39 países y con 4.400 oficinas en el mundo requiere contratar a un Analista de estadísticaspara un importante cliente.Requisitos: Estudios: Informática, Ingeniería en Computación, Data Engineer Cloud, Ingeniería en Informática, Ciencias de la Computación, o afines. Python: manejo de librerías como Pandas, NumPy, y preferentemente experiencia en automatización de tareas o análisis de datos. SQL Server / SQL Developer (Oracle Database): Nivel Avanzado. Capacidad para escribir y optimizar consultas, crear vistas, procedimientos almacenados y realizar análisis sobre bases de datos relacionales. Power BI: experiencia en la creación de dashboards, uso de DAX básico/intermedio y conexión a diversas fuentes de datos. Manejo de ETL y BigQuery. Experiencia en plataformas Cloud (AWS o Google Cloud Platform - GCP). Implementación y administración de servicios de datos en la nube. Experiencia en proyectos de migración de datos y procesos desde entornos Oracle y/o SQL Server hacia plataformas Cloud (AWS o Google Cloud Platform).Datos adicionales: Renta líquida 1.300.000 Primera instancia 2 meses, posible extensión. Modalidad híbrida.Esta oferta laboral se rige bajo la Ley Nº21.015 que incentiva la inclusión de personas con discapacidad al mundo laboral.
