@@ -1,0 +1,7 @@
+URL: https://www.laborum.cl/empleos/especialista-people-analytics-1118689305.html
+EMPRESA: Confidencial
+UBICACION: Santiago de Chile, Región Metropolitana
+TIPO: Full-time - Presencial
+
+DESCRIPCIÓN:
+Importante empresa con presencial a nivel nacional, requiere "Especialista People Analytics", cuya misión consiste en transformar datos dispersos del ciclo de vida del colaborador en modelos predictivos e información accionable que respalden decisiones sobre retención, desempeño, compensaciones y diseño organizacional, actuando como el puente estratégico entre la gestión de Personas y la ciencia de datos.Requisitos: Ingeniería Civil Industrial, Comercial o carrera afín.  Mínimo 2 a 4 años trabajando en análisis de datos, idealmente en áreas de People Analytics, Compensaciones, Control de Gestión o Business Intelligence. Dominio avanzado de Power BI.  Manejo sólido de SQL y Excel avanzado; conocimientos intermedios en Python.  Experiencia extrayendo y modelando datos desde plataformas como SAP SuccessFactors, Workday, Buk, Rankmi o similares. Conocimiento de leyes de protección de datos personales y confidencialidad de la información.
