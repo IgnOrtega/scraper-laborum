@@ -1,0 +1,7 @@
+URL: https://www.laborum.cl/empleos/administrador-de-sistemas-windows-y-linux-1118690395.html
+EMPRESA: Wall Partners
+UBICACION: Providencia, Región Metropolitana
+TIPO: Full-time - Híbrido
+
+DESCRIPCIÓN:
+¿Tu fuerte es Windows Server y también tienes experiencia administrando Linux?En Wall Partners buscamos un/a Administrador/a de Sistemas para trabajar en un entorno mixto, con un foco aproximado de 70% Windows y 30% Linux. Si disfrutas automatizar tareas, investigar fallas y mantener servicios operativos durante cambios y actualizaciones, queremos conocerte.¿Qué necesitas para postular? Experiencia administrando Windows Server en ambientes productivos. Manejo de Active Directory, PowerShell, DHCP, servidores de archivos y Microsoft 365. Experiencia aplicando parches y actualizaciones y resolviendo incidentes de infraestructura. Experiencia con Red Hat Enterprise Linux (RHEL) y servidores físicos. Inglés avanzado para comunicar incidentes y coordinar acciones técnicas.¡Postula con tu CV actualizado e incluye las versiones de Windows Server y RHEL que has administrado!
