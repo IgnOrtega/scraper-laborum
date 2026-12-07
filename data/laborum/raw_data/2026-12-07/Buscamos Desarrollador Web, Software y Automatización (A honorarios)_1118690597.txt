@@ -1,0 +1,7 @@
+URL: https://www.laborum.cl/empleos/buscamos-desarrollador-web-software-y-automatizacion-a-honorarios-1118690597.html
+EMPRESA: Confidencial
+UBICACION: Las Condes, Región Metropolitana
+TIPO: Full-time - Híbrido
+
+DESCRIPCIÓN:
+En nuestro equipo estamos buscando a alguien con ganas de construir, conectar herramientas y resolver problemas reales.  ¿Qué vas a hacer? Desarrollar y mantener páginas web, aplicaciones web y herramientas internas (además de funcionalidades en CRM o apps). Crear automatizaciones e integrar plataformas mediante APIs, webhooks y flujos que optimicen procesos internos y de clientes. Detectar errores, investigar su causa raíz y ejecutar los ajustes técnicos necesarios. Apoyarte en herramientas de inteligencia artificial para desarrollar, investigar, documentar y resolver más rápido. Documentar avances y trabajar codo a codo con distintos equipos (como Comercial, Diseño, Producto, Marketing y Operaciones).
