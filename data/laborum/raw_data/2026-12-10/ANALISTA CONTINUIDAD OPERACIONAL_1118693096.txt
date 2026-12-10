@@ -1,0 +1,7 @@
+URL: https://www.laborum.cl/empleos/analista-continuidad-operacional-1118693096.html
+EMPRESA: Compañía de Seguros de Vida Cámara SA
+UBICACION: Alhué, Región Metropolitana
+TIPO: Full-time - Presencial
+
+DESCRIPCIÓN:
+Objetivo: Apoyar en la gestión inicial de incidentes y en la operación diaria para mantener la continuidad operacional, asegurando una respuesta rápida y eficiente a los problemas iniciales y contribuyendo al monitoreo y reporte de sistemas.Funciones Específicas:Análisis Inicial de Incidentes: Clasificar tickets según su nivel de criticidad y complejidad, derivando aquellos que requieran atención especializada.Monitoreo de Sistemas: Vigilar constantemente los sistemas para detectar y alertar sobre posibles incidencias.Soporte en Herramientas de Ticketing: Asistir en la gestión y actualización de categorías, SLAs y grupos de soporte en la herramienta de tickets.Reporte de Casos: Elaborar informes sobre los tickets atendidos, destacando tendencias y áreas de mejora.Apoyo en Reuniones de Monitoreo: Participar en reuniones con grupos de soporte para asegurar la correcta configuración de alertas de monitoreo.
