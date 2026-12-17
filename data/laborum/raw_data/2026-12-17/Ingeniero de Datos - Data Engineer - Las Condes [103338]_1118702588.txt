@@ -1,0 +1,7 @@
+URL: https://www.laborum.cl/empleos/ingeniero-de-datos-data-engineer-las-condes-103338-1118702588.html
+EMPRESA: MANDOMEDIO
+UBICACION: Las Condes, Región Metropolitana
+TIPO: Full-time - Híbrido
+
+DESCRIPCIÓN:
+📢¡Estamos buscando un/a Ingeniero/a de Datos!💡Si te apasiona transformar datos en información estratégica, automatizar procesos y desarrollar soluciones que faciliten la toma de decisiones, ¡esta oportunidad puede interesarte!🎯Buscamos un/a profesional analítico, autónomo y proactivo, con interés por trabajar transversalmente con distintas áreas de una organización.💻Tus funciones serán: Gestionar y modelar el Data Warehouse de la organización. Desarrollar consultas SQL para extraer y transformar información. Mantener y optimizar procesos ETL e integración de datos. Crear y mejorar dashboards, indicadores y reportes en Power BI. Levantar requerimientos de información con distintas áreas del negocio. Automatizar procesos y contribuir a la calidad de los datos. Elaborar documentación técnica y funcional.🔎Lo que buscamos:  Formación en Ingeniería Civil Industrial, Comercial, Informática, Control de Gestión o carreras afines. Experiencia de 1 a 2 años en cargos relacionados con ingeniería de datos, analítica o Business Intelligence. SQL avanzado. Power BI y manejo de DAX. Conocimientos de Python. Deseable experiencia con AWS y modelamiento de datos. Inglés a nivel de lectura.🚀Te invitamos a postular!
