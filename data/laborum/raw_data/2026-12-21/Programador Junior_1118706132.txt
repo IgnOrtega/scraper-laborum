@@ -1,0 +1,7 @@
+URL: https://www.laborum.cl/empleos/programador-junior-1118706132.html
+EMPRESA: Clínica Las Condes S.A
+UBICACION: Las Condes, Región Metropolitana
+TIPO: Full-time - Presencial
+
+DESCRIPCIÓN:
+¿Cuáles serán tus principales responsabilidades? Desarrollar, programar y mantener aplicaciones de software, plataformas web e interfaces digitales. Integrar sistemas y bases de datos con los repositorios institucionales y plataformas de la Clínica. Ejecutar pruebas de funcionamiento, integración y seguridad de las aplicaciones desarrolladas. Optimizar el rendimiento y la arquitectura de los sistemas existentes. Documentar técnicamente el código, las arquitecturas, APIs y manuales de usuario. Investigar e incorporar nuevas tecnologías, lenguajes y metodologías de desarrollo. Velar por la continuidad operacional, seguridad y escalabilidad de las soluciones tecnológicas.¿Qué buscamos? Título profesional de Ingeniería Civil Informática, Ingeniería en Ejecución Informática, Ingeniería en Computación o carrera afín. Mínimo 1 años de experiencia en desarrollo de software, integración de sistemas y gestión de bases de datos. Experiencia en proyectos de alta complejidad; idealmente en el sector salud o educación. Conocimientos en lenguajes de programación como Python, JavaScript/TypeScript, Java o C#. Manejo de frameworks como React, Angular, Node.js, Django o .NET. Experiencia con bases de datos SQL/NoSQL, como PostgreSQL, MySQL o MongoDB.
